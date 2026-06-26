@@ -1,0 +1,772 @@
+[
+  {
+    "page": 1,
+    "questions": []
+  },
+  {
+    "page": 2,
+    "questions": [
+      {
+        "question": "What fiscal year does Report No. 24 of 2017 cover?",
+        "answer": "The report covers the year ended March 2016."
+      },
+      {
+        "question": "Which organization issued the report titled \"Union Government (Defence Services) Air Force\"?",
+        "answer": "The report was issued by the Comptroller and Auditor General of India."
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "questions": [
+      {
+        "question": "On which page does the audit finding titled \"Induction of Strategic Missile System in ‘S’ Sector\" appear?",
+        "answer": "Page 11"
+      },
+      {
+        "question": "What is the paragraph number for the \"Audit methodology and procedure\" subsection?",
+        "answer": "1.3"
+      }
+    ]
+  },
+  {
+    "page": 4,
+    "questions": [
+      {
+        "question": "On which page does the section titled \"Serviceability and Maintenance of IL Series Aircraft\" appear?",
+        "answer": "Page 29."
+      },
+      {
+        "question": "What is the page range for the Annexure listed at the end of the document?",
+        "answer": "Pages 49 to 50."
+      }
+    ]
+  },
+  {
+    "page": 5,
+    "questions": [
+      {
+        "question": "To whom and under which constitutional article was this report prepared for submission?",
+        "answer": "The report was prepared for submission to the President under Article 151 of the Constitution."
+      },
+      {
+        "question": "What time periods do the audit instances covered in this report include?",
+        "answer": "The audit instances primarily cover the period 2015‑16, and also include instances that came to notice in earlier years and those relating to periods after 2015‑16 wherever necessary."
+      }
+    ]
+  },
+  {
+    "page": 6,
+    "questions": [
+      {
+        "question": "What proportion of the Indian Air Force's total 2015-16 expenditure was capital in nature?",
+        "answer": "58.81 per cent of the IAF's total expenditure was capital in nature."
+      },
+      {
+        "question": "How many autopilots had been integrated on Jaguar aircraft by March 2017, and which component caused them to function sub‑optimally?",
+        "answer": "Only 18 autopilots had been integrated, and they functioned sub‑optimally due to a malfunctioning Auto Pilot Electronic Unit (APEU)."
+      }
+    ]
+  },
+  {
+    "page": 7,
+    "questions": [
+      {
+        "question": "How many of the under vehicle scanning (UVS) systems procured by the Indian Air Force are currently functioning?",
+        "answer": "Only 17 UVS systems are functioning as on date."
+      },
+      {
+        "question": "What additional expenditure was incurred due to higher rates for the overhaul of aero‑engines after 2014?",
+        "answer": "An additional expenditure of `3.86 crore was incurred due to higher rates of the overhaul in succeeding years."
+      }
+    ]
+  },
+  {
+    "page": 8,
+    "questions": [
+      {
+        "question": "What factors contributed to the low serviceability of the IL fleet in the Indian Air Force?",
+        "answer": "Low serviceability was due to delay in servicing and repair caused by poor availability of spares and the IAF’s delay in signing a maintenance support contract with Original Equipment Manufacturers (OEM); the avionics had not been upgraded and remained at 1985 vintage; and there was a delay in carrying out the first and second overhauls of IL‑76 aircraft, resulting in them being flown well past the due overhaul date."
+      },
+      {
+        "question": "Why was the ‘D’ level facility for AN‑32 aircraft not operationalised?",
+        "answer": "The ‘D’ level facility was not operationalised because of a lack of due diligence by the Ministry/Indian Air Force in ensuring the transfer of technology (ToT) for re‑equipment/avionics (RE) systems of AN‑32 aircraft before concluding the contract/addendum, leading to dependency on multiple OEMs and accumulation of repairables with serviceability and financial concerns."
+      }
+    ]
+  },
+  {
+    "page": 9,
+    "questions": [
+      {
+        "question": "What does the abbreviation APEU stand for?",
+        "answer": "Auto Pilot Electronic Unit"
+      },
+      {
+        "question": "In the glossary, what is the meaning of AUW?",
+        "answer": "All-Up-Weight"
+      }
+    ]
+  },
+  {
+    "page": 10,
+    "questions": [
+      {
+        "question": "What does the abbreviation LTMPS stand for?",
+        "answer": "Long Term Maintenance and Product Support"
+      },
+      {
+        "question": "What is the meaning of MTBF as listed on the page?",
+        "answer": "Mean Time Between Failure"
+      }
+    ]
+  },
+  {
+    "page": 11,
+    "questions": [
+      {
+        "question": "How many commands does the Indian Air Force have and how are they categorized?",
+        "answer": "The Indian Air Force has seven commands: five operational commands and two functional commands (one Training Command and one Maintenance Command)."
+      },
+      {
+        "question": "What is the approximate annual budget of the Military Engineer Services (MES)?",
+        "answer": "The Military Engineer Services has an annual budget of approximately `9,000 crore."
+      }
+    ]
+  },
+  {
+    "page": 12,
+    "questions": [
+      {
+        "question": "Which legal authorities define the audit authority and methodology for the Air Force?",
+        "answer": "Audit authority and methodology are defined by Article 149 of the Constitution of India, the Comptroller and Auditor General’s (Duties, Powers and Conditions of Service) Act, 1971, and the Regulations of Audit and Accounts 2007."
+      },
+      {
+        "question": "What are the primary factors used to assess the severity of audit risks in the Air Force audit methodology?",
+        "answer": "The primary factors are expenditure incurred, operational significance, past audit results, and the strength of internal control."
+      }
+    ]
+  },
+  {
+    "page": 13,
+    "questions": [
+      {
+        "question": "What was the actual defence expenditure for the fiscal year 2013-14?",
+        "answer": "The actual defence expenditure in 2013-14 was `2,09,789 crore."
+      },
+      {
+        "question": "By what percentage did the defence expenditure increase from 2011-12 to 2015-16?",
+        "answer": "Defence expenditure increased by 38.45 per cent from `1,75,898 crore in 2011-12 to `2,43,534 crore in 2015-16."
+      }
+    ]
+  },
+  {
+    "page": 14,
+    "questions": [
+      {
+        "question": "What was the total final grant (capital plus revenue) allocated to the Indian Air Force for the fiscal year 2013-14?",
+        "answer": "The total final grant for 2013-14 was 58,662 crore."
+      },
+      {
+        "question": "In which fiscal year did the Air Force record the highest capital expenditure as a percentage of its final grant, and what was that percentage?",
+        "answer": "The highest capital expenditure percentage was in 2013-14, at 65.68% of the final grant."
+      }
+    ]
+  },
+  {
+    "page": 15,
+    "questions": [
+      {
+        "question": "What was the IAF's total expenditure in the fiscal year 2014-15 and how did it change in 2015-16?",
+        "answer": "The IAF's total expenditure was `55,481 crore in 2014-15 and decreased by 4.38 % to `53,047 crore in 2015-16."
+      },
+      {
+        "question": "According to the report, what proportion of the IAF's total expenditure is typically spent on capital expenditure?",
+        "answer": "The report states that the IAF has been spending between 59 % and 65 % of its total expenditure on capital expenditure."
+      }
+    ]
+  },
+  {
+    "page": 16,
+    "questions": [
+      {
+        "question": "How much was spent on aircraft and aero‑engines in 2015‑16 and what percentage of the total capital expenditure did this represent?",
+        "answer": "In 2015‑16, `19,156 crore` was spent on aircraft/aero‑engines, which accounted for **61.40 %** of the total IAF capital expenditure."
+      },
+      {
+        "question": "What was the change in total capital expenditure of the IAF from 2011‑12 to 2015‑16, both in rupees and percentage?",
+        "answer": "Total capital expenditure increased from `28,812 crore` in 2011‑12 to `31,198 crore` in 2015‑16, a rise of **2,386 crore**, which is an **8.28 %** increase over the five‑year period."
+      }
+    ]
+  },
+  {
+    "page": 17,
+    "questions": [
+      {
+        "question": "What was the total revenue expenditure of the Indian Air Force in the financial year 2013-14?",
+        "answer": "The total revenue expenditure in 2013-14 was `20,160 crore."
+      },
+      {
+        "question": "Which revenue expenditure component accounted for the highest share of the IAF budget in 2015-16, and what was its percentage?",
+        "answer": "Pay and allowances accounted for the highest share, representing 52 % of the total revenue expenditure in 2015-16."
+      }
+    ]
+  },
+  {
+    "page": 18,
+    "questions": [
+      {
+        "question": "What were the IAF's revenue expenditure percentages for March 2016 and for the last quarter of the 2015‑16 financial year?",
+        "answer": "The revenue expenditure was 12.6 per cent in March 2016 and 30.2 per cent for the last quarter of the year."
+      },
+      {
+        "question": "Did the year‑end revenue and capital expenditures stay within the limits set by the Ministry of Finance, and what are those limits?",
+        "answer": "Yes, they were within the permissible limits. The Ministry of Finance allows up to 15 per cent for revenue expenditure and up to 33 per cent for capital expenditure."
+      }
+    ]
+  },
+  {
+    "page": 19,
+    "questions": [
+      {
+        "question": "What was the percentage decrease in the IAF's receipts and recoveries from FY 2014-15 to FY 2015-16?",
+        "answer": "The receipts and recoveries showed a decrease of 71.87 per cent from `2,944 crore in 2014-15 to `829 crore in 2015-16."
+      },
+      {
+        "question": "What were the lowest and highest total receipts and recoveries recorded for the IAF during the period 2011-12 to 2015-16?",
+        "answer": "The receipts and recoveries ranged between `549 crore (lowest) and `2,944 crore (highest) during the five‑year period."
+      }
+    ]
+  },
+  {
+    "page": 20,
+    "questions": [
+      {
+        "question": "How many audit paragraphs did the Ministry fail to submit Action Taken Notes for, even on the first submission?",
+        "answer": "2 audit paragraphs/reports have not had ATNs submitted by the Ministry even for the first time."
+      },
+      {
+        "question": "What total financial amount did IAF authorities recover or save through audit actions in 2016‑17?",
+        "answer": "The IAF recovered a total financial implication of `21.57 crore during 2016‑17."
+      }
+    ]
+  },
+  {
+    "page": 21,
+    "questions": [
+      {
+        "question": "What was the total procurement cost for the six squadrons of the Strategic missile system from Bharat Electronics Limited, excluding taxes?",
+        "answer": "The total procurement cost was `3,619.25 crore."
+      },
+      {
+        "question": "According to the report, what was the primary cause for the delay in installing the missile systems at the six designated sites?",
+        "answer": "The primary cause was a delay in execution of civil works at the sites."
+      }
+    ]
+  },
+  {
+    "page": 22,
+    "questions": [
+      {
+        "question": "How many missiles were test‑fired up to November 2014 and what proportion of them failed?",
+        "answer": "Twenty missiles were test‑fired between April and November 2014, and six of them failed, which is 30 percent."
+      },
+      {
+        "question": "What specific quality deficiencies were identified in the Strategic missile system delivered by BEL?",
+        "answer": "The missiles fell short of the target, had lower than required velocity, exhibited malfunctioning of critical units such as the Servo Control Unit and Connector, and two missiles failed to take off because the booster nozzle failed."
+      }
+    ]
+  },
+  {
+    "page": 23,
+    "questions": [
+      {
+        "question": "When were the failure analyses for the first three and the next three missiles completed, and what was the status of missile replacement by March 2017?",
+        "answer": "The failure analysis of the first three failed missiles was completed in August 2014, and the analysis of the next three missiles was completed in May 2016. By March 2017, IAF said that BEL had replaced three failed missiles in January 2016 and the remaining three missiles were still pending replacement."
+      },
+      {
+        "question": "What infrastructure was required before the Strategic missile system could be delivered, and what was the completion status of this work at the sites as of October 2016?",
+        "answer": "BEL had to create infrastructure including missile storage buildings with suitable temperature and humidity, a preparation and testing building, workshops, a vehicle‑maintenance building, a ramp for radar deployment, and other related civil works. This infrastructure was not completed at any site until October 2016. At two stations, 98 % and 80 % of the work was completed, but IAF had not taken over the buildings because construction defects made them unsuitable for missile storage. At the other stations, progress was below 45 % as of October 2016."
+      }
+    ]
+  },
+  {
+    "page": 24,
+    "questions": [
+      {
+        "question": "What cost did the CCS initially approve for the infrastructure, what amount did BEL initially quote, and how was the cost difference eventually resolved?",
+        "answer": "The CCS approved a cost of `99.84 crore for the creation of the infrastructure, while BEL initially quoted `104.66 crore. After a 20‑month discussion to resolve the roughly `5 crore difference, BEL finally agreed to complete the work at the CCS‑approved cost of `99.84 crore."
+      },
+      {
+        "question": "According to the infrastructure contract signed in November 2012, when were the sites supposed to be handed over to BEL, and how many stations had actually been handed over by October 2016?",
+        "answer": "The contract stipulated that the sites were to be handed over within six months of signing, i.e., by May 2013. However, by October 2016 only four stations had been handed over, and this occurred after a delay of two years or more (between May 2015 and February 2016)."
+      }
+    ]
+  },
+  {
+    "page": 25,
+    "questions": [
+      {
+        "question": "What were the contractual timelines for starting and finishing the Site Acceptance Test (SAT) for the Strategic missile system?",
+        "answer": "The SAT was to commence within 30 days after receipt of the Strategic missile system at the site and be completed within 60 days."
+      },
+      {
+        "question": "How many sites began the SAT, and what delays were reported for those sites?",
+        "answer": "SAT was taken up at three sites, with delays ranging from seven months to one year. The remaining three sites have not yet commenced the SAT."
+      }
+    ]
+  },
+  {
+    "page": 26,
+    "questions": [
+      {
+        "question": "What are the recommended storage conditions for missiles to prevent deterioration?",
+        "answer": "Missiles should be stored in an air‑conditioned environment at 23 ± 2 °C with a relative humidity of 55 ± 5%."
+      },
+      {
+        "question": "According to the December 2010 contract, when does the warranty period start for the Strategic missile system and for its maintenance spares and test equipment?",
+        "answer": "The warranty period for the Strategic missile system is 24 months from the date of successful commissioning, whereas for maintenance spares and test equipment it starts from the date of their receipt."
+      }
+    ]
+  },
+  {
+    "page": 27,
+    "questions": [
+      {
+        "question": "When did the warranty period for the maintenance spares and test equipment expire for one station?",
+        "answer": "The warranty period of the maintenance spares and test equipment expired in respect of one station in December 2016."
+      },
+      {
+        "question": "How many external‑service works were sanctioned, what was their total cost, and during which months and years were they sanctioned?",
+        "answer": "Sixteen works for external services at six stations were sanctioned at a cost of `297.43 crore, and they were sanctioned between March 2014 and March 2016."
+      }
+    ]
+  },
+  {
+    "page": 28,
+    "questions": [
+      {
+        "question": "How many of the 35 autopilots procured between 2006 and 2008 had been integrated into Jaguar aircraft by March 2017?",
+        "answer": "Only 18 of the 35 autopilots procured earlier had been integrated on the Jaguar aircraft as of March 2017."
+      },
+      {
+        "question": "What are the required useful life and mean time between failure (MTBF) specifications for the Jaguar autopilot?",
+        "answer": "The useful life of the Jaguar autopilot should be at least 25 years, with a mean time between failure (MTBF) of 5,000 hours."
+      }
+    ]
+  },
+  {
+    "page": 29,
+    "questions": [
+      {
+        "question": "How many autopilots had HAL integrated out of the original 35, and by when was this achieved?",
+        "answer": "HAL had integrated 18 out of the 35 autopilots by March 2017."
+      },
+      {
+        "question": "What was the total cost of the contract with Thales for 95 autopilots, and how many of those autopilots had been received by the IAF as of November 2016?",
+        "answer": "The contract with Thales for 95 autopilots was valued at 23.33 million euros (approximately ₹163 crore) and, as of November 2016, the IAF had received 30 of those autopilots."
+      }
+    ]
+  },
+  {
+    "page": 30,
+    "questions": [
+      {
+        "question": "How many Jaguar aircraft could be upgraded with autopilot capability as of October 2016?",
+        "answer": "Only 18 aircraft could be upgraded with autopilot capability."
+      },
+      {
+        "question": "What was the cost of the mini Crash Fire Tenders that the IAF procured?",
+        "answer": "The mini Crash Fire Tenders were procured at a cost of ₹31.34 crore."
+      }
+    ]
+  },
+  {
+    "page": 31,
+    "questions": [
+      {
+        "question": "What is the shelf life of the mini Crash Fire Tenders (CFTs) supplied for the ALGs?",
+        "answer": "The shelf life of these mini CFTs is nine years."
+      },
+      {
+        "question": "How many mini CFTs were delivered by the vendor in February 2014, and what was the cost of that order in euros?",
+        "answer": "Four mini CFTs were delivered in February 2014, and the order cost Euro 2,240,000."
+      }
+    ]
+  },
+  {
+    "page": 32,
+    "questions": [
+      {
+        "question": "When did Air HQ place the supply orders for the mini CFTs, and how does this timing relate to the issuance of the approving authorities (AA) for infrastructure works?",
+        "answer": "Air HQ placed the supply orders for procurement of mini CFTs in April 2012 and March 2013, which was before the Ministry of Defence issued the approving authorities for the infrastructure works (issued in October/November 2012 and June 2014)."
+      },
+      {
+        "question": "What were the guarantee and defect‑liability periods for the mini CFTs, and when did these periods expire?",
+        "answer": "The guarantee and defect‑liability period expired up to September 2014 for five mini CFTs and up to February 2015 for four mini CFTs."
+      }
+    ]
+  },
+  {
+    "page": 33,
+    "questions": [
+      {
+        "question": "What is the annual capacity of the IAF's repair and overhaul (ROH) facility for the TV3-117MT engine variant?",
+        "answer": "The IAF's ROH facility has an annual capacity of 60 aero-engines for that variant."
+      },
+      {
+        "question": "What was the additional expenditure incurred because of higher overhaul rates in the years after 2014?",
+        "answer": "An additional expenditure of `3.86 crore was incurred due to higher rates of the overhaul in succeeding years."
+      }
+    ]
+  },
+  {
+    "page": 34,
+    "questions": [
+      {
+        "question": "How many aero‑engines were actually sent for overhaul in 2014, and what was the unit overhaul cost per engine that year?",
+        "answer": "In 2014, 23 aero‑engines were actually sent for overhaul, and the unit rate of overhaul was 274,481 USD per engine."
+      },
+      {
+        "question": "How many aircraft‑on‑ground (AOG) demands were pending in the IAF in January 2015 because of unavailable aero‑engines?",
+        "answer": "There were 28 AOG demands pending in January 2015."
+      }
+    ]
+  },
+  {
+    "page": 35,
+    "questions": [
+      {
+        "question": "What temperature and humidity conditions are required for the air‑conditioned storage of Recce pods?",
+        "answer": "Recce pods require air‑conditioned storage for 24 hours with a humidity‑controlled temperature of 23 ± 2 °C."
+      },
+      {
+        "question": "How much extra expenditure was incurred because Recce missions in the ‘S’ sector had to be conducted from Air Force Station ‘CC’ during 2011‑2016?",
+        "answer": "An additional expenditure of `34.40 crore was incurred."
+      }
+    ]
+  },
+  {
+    "page": 36,
+    "questions": [
+      {
+        "question": "What was the revised cost approved for the civil works and the target completion date?",
+        "answer": "The revised cost was `4.03 crore, with the work intended to be completed by August 2015."
+      },
+      {
+        "question": "How many sorties were flown between 2011 and 2016, and what additional expenditure did the IAF incur because of the delay?",
+        "answer": "A total of 42 sorties were flown, resulting in an additional expenditure of `34.40 crore."
+      }
+    ]
+  },
+  {
+    "page": 37,
+    "questions": [
+      {
+        "question": "How many Under Vehicle Scanning (UVS) systems did the Indian Air Force procure between March 2012 and November 2012, and what was the total cost?",
+        "answer": "The Indian Air Force procured 57 UVS systems during March 2012 to November 2012 at a cost of `17.09 crore."
+      },
+      {
+        "question": "As reported, how many UVS systems are currently functioning and what percentage of the installed systems have become non‑functional?",
+        "answer": "Only 17 UVS systems are functioning. Out of the 45 systems that had been installed, 43 (95 per cent) have become non‑functional."
+      }
+    ]
+  },
+  {
+    "page": 38,
+    "questions": [
+      {
+        "question": "What was the warranty period specified for the UVS systems?",
+        "answer": "The warranty period was 12 to 24 months."
+      },
+      {
+        "question": "By February 2017, what percentage of the procured UVS systems were not functioning or installed?",
+        "answer": "Seventy percent of the procured UVS systems were not functioning or installed."
+      }
+    ]
+  },
+  {
+    "page": 39,
+    "questions": [
+      {
+        "question": "How many IL-76 aircraft does the Indian Air Force operate, and in what time period were they procured?",
+        "answer": "The Indian Air Force has 14 IL-76 aircraft, procured during 1985 to 1989."
+      },
+      {
+        "question": "What were the primary factors contributing to the low serviceability of the IAF's IL fleet?",
+        "answer": "Serviceability was low because of delays in servicing and repair due to poor availability of spares and the IAF’s delay in signing maintenance support contracts with OEMs, the continued use of 1985‑vintage avionics, and delays in carrying out the first and second overhauls of the IL-76 aircraft."
+      }
+    ]
+  },
+  {
+    "page": 40,
+    "questions": [
+      {
+        "question": "What are the maximum payload and All Up Weight (AUW) of the IL‑76 aircraft in the IAF fleet?",
+        "answer": "The IL‑76 aircraft has a maximum payload of 47 tons and an All Up Weight (AUW) of 190 tons."
+      },
+      {
+        "question": "Where are the IL‑76 and IL‑78 squadrons based, and under which headquarters do they operate?",
+        "answer": "The IL‑76 squadron is based at AFS‑E under Headquarters Western Air Command (HQ WAC), while the IL‑78 squadron is based at AFS‑A under Headquarters Central Air Command (HQ CAC)."
+      }
+    ]
+  },
+  {
+    "page": 41,
+    "questions": [
+      {
+        "question": "What time period did the audit cover?",
+        "answer": "The audit covered the period from 2010-11 to 2015-16."
+      },
+      {
+        "question": "When were the entry and exit conferences for the audit held?",
+        "answer": "The entry conference was held on 17 June 2015, and the exit conference was held on 18 July 2016."
+      }
+    ]
+  },
+  {
+    "page": 42,
+    "questions": [
+      {
+        "question": "How many IL-76 aircraft were actually held and operated by the IAF, and how does this number compare to the number authorized in the Policy page?",
+        "answer": "The Policy page authorizes 12 IL-76 aircraft, but the IAF was actually holding and operating 14 aircraft."
+      },
+      {
+        "question": "What were the costs and completion status of the hangars built for the IL-76 fleet according to the audit findings?",
+        "answer": "One hangar for the 14 IL-76 aircraft was completed in 2016 at a cost of ₹21.48 crore. A second hangar, being constructed by altering the existing hangar, cost ₹8.79 crore and had not yet been completed."
+      }
+    ]
+  },
+  {
+    "page": 43,
+    "questions": [
+      {
+        "question": "What runway length is required for an IL‑78 aircraft to carry its optimum quantity of fuel?",
+        "answer": "The runway length required for carrying the optimum quantity of fuel is between 11,480 feet and 15,022 feet."
+      },
+      {
+        "question": "Which of the ten identified airfields had its runway partially extended, and to what length?",
+        "answer": "Only the runway at AFS‑A was extended partially, up to 10,500 feet."
+      }
+    ]
+  },
+  {
+    "page": 44,
+    "questions": [
+      {
+        "question": "According to the audit report, how many airfields had a Hydrant Refuelling System (HRS) installed, and which ones were they?",
+        "answer": "Only two airfields had an HRS installed: AFS‑A and AFS‑B."
+      },
+      {
+        "question": "How many dedicated air corridors were proposed for air‑to‑air refuelling, and has approval been obtained?",
+        "answer": "The Squadron proposed the creation of 12 dedicated air corridors, but approval from the Director General of Civil Aviation (DGCA) has not yet been obtained."
+      }
+    ]
+  },
+  {
+    "page": 45,
+    "questions": [
+      {
+        "question": "What was the range of serviceability percentages reported for Aerial Refuelling Pods (ARPs) between 2010 and 2016?",
+        "answer": "The serviceability of Aerial Refuelling Pods ranged between 43.25 per cent and 66.67 per cent during 2010 to 2016."
+      },
+      {
+        "question": "What serviceability level does the Indian Air Force desire for the IL‑76 and IL‑78 aircraft?",
+        "answer": "The IAF desires a serviceability level of 70 per cent for both IL‑76 and IL‑78 aircraft."
+      }
+    ]
+  },
+  {
+    "page": 46,
+    "questions": [
+      {
+        "question": "What was the average percentage of IL‑76 aircraft that remained grounded, as reported in the document?",
+        "answer": "On average, 41 percent of IL‑76 aircraft remained grounded."
+      },
+      {
+        "question": "During the period 2010‑11 to 2014‑15, what percentage of spares demands for the IL‑78 fleet were satisfied within 15 days?",
+        "answer": "Less than three percent of spares demands for the IL‑78 fleet were met within 15 days during that period."
+      }
+    ]
+  },
+  {
+    "page": 47,
+    "questions": [
+      {
+        "question": "How many IL-76 AOG demands were raised and how many of those were met within the first day to the 15th day during the 2013-14 fiscal year?",
+        "answer": "In 2013-14, 729 IL-76 AOG demands were raised, and 27 of them were met within the first day to the 15th day."
+      },
+      {
+        "question": "According to the report, what are the three aircraft servicing intervals based on flight hours?",
+        "answer": "The report states that servicing is performed every 300 flying hours, a more rigorous service every 900 flying hours, and another type of service after every 1800 flying hours."
+      }
+    ]
+  },
+  {
+    "page": 48,
+    "questions": [
+      {
+        "question": "What percentage of second‑line servicing for the IL‑78 fleet was not completed within the prescribed timeframe?",
+        "answer": "70 percent of the servicing for the IL‑78 fleet was not done within their prescribed timeframe."
+      },
+      {
+        "question": "How many 1800‑hour second‑line servicings were carried out for the IL‑78 aircraft and what proportion of them were completed within the prescribed period?",
+        "answer": "A total of 61 1800‑hour servicings were carried out for the IL‑78 fleet, and 50 percent of those (4 servicings) were completed within the prescribed period."
+      }
+    ]
+  },
+  {
+    "page": 49,
+    "questions": [
+      {
+        "question": "According to the OEM, after how many flying hours, flight cycles, or calendar years must IL‑76 engines be overhauled?",
+        "answer": "IL‑76 engines are to be overhauled after 2000 flying hours or 1500 flight cycles or 10 calendar years, whichever is earlier."
+      },
+      {
+        "question": "What were the cited reasons for the IAF's inability to follow OEM bulletins when servicing IL aircraft engines during the audit period?",
+        "answer": "The audit found that seven cases could not adhere to OEM bulletins because checking devices and tools were not available and because training had not been provided to Air Force personnel."
+      }
+    ]
+  },
+  {
+    "page": 50,
+    "questions": [
+      {
+        "question": "According to the OEM, after how many years should the first overhaul of an IL‑76 aircraft be performed, and what later extension was made?",
+        "answer": "The OEM states that the first overhaul of an IL‑76 aircraft should be carried out after five years, which was later extended to ten years."
+      },
+      {
+        "question": "By how many hours did the nine IL‑76 aircraft, which flew after the expiry of their prescribed life, operate on average without undergoing the required second overhaul?",
+        "answer": "On average, these aircraft flew 107 hours without the second overhaul after their prescribed life had expired."
+      }
+    ]
+  },
+  {
+    "page": 51,
+    "questions": [
+      {
+        "question": "What are the OEM's prescribed criteria for overhauling IL‑78 aero‑engines?",
+        "answer": "The OEM prescribed that the engines of IL‑78 will be overhauled after 3000 flight hours or 1500 flight cycles or 10 years, whichever occurs earlier."
+      },
+      {
+        "question": "Did the IAF have a separate contract for the overhaul of IL‑78 engines, and how were those engines being overhauled according to the audit?",
+        "answer": "No separate contract for IL‑78 engine overhaul was signed; the IAF was sending IL‑78 engines for overhaul under the contract for the overhaul of IL‑76 engines."
+      }
+    ]
+  },
+  {
+    "page": 52,
+    "questions": [
+      {
+        "question": "According to the report, what overhaul interval did the OEM prescribe for IL‑78 engines after their first overhaul, and how does this differ from the interval that actually applies to those engines?",
+        "answer": "The OEM prescribed the next overhaul to be due after 2000 hours, whereas the actual interval applicable to IL‑78 engines is 3000 hours."
+      },
+      {
+        "question": "What change does the report recommend for the authorized number of IL‑76 aircraft, and what is the current authorized count?",
+        "answer": "The recommendation is to revise the authorization from 12 aircraft to 14 aircraft."
+      }
+    ]
+  },
+  {
+    "page": 53,
+    "questions": [
+      {
+        "question": "What is the cost of the equipment supplied for setting up the ‘D’ level repairs facility for AN-32 RE aircraft, and how is this amount expressed in the report?",
+        "answer": "The equipment supplied by the original equipment manufacturers for setting up the ‘D’ level repairs facility cost USD 2,123,850 (equivalent to 10.51 crore)."
+      },
+      {
+        "question": "Why was the establishment of the ‘D’ level facility for AN-32 RE aircraft delayed, according to the Ministry's Action Taken Note?",
+        "answer": "The delay was caused by the need to change the equipment to be supplied for the ‘D’ level facility from Russian origin to Western origin."
+      }
+    ]
+  },
+  {
+    "page": 54,
+    "questions": [
+      {
+        "question": "How many warranty‑expired Cat ‘D’ rotables/LRUs had accumulated at the BRD by April 2015?",
+        "answer": "150 warranty‑expired Cat ‘D’ rotables/LRUs had accumulated at the BRD by April 2015."
+      },
+      {
+        "question": "What was the total cost incurred for the four repair and overhaul contracts signed between May 2015 and January 2016 for nine of the AN‑32 RE systems?",
+        "answer": "The four contracts cost `10.5931 crore."
+      }
+    ]
+  },
+  {
+    "page": 55,
+    "questions": [
+      {
+        "question": "According to Rule 177 of the Defence Travel Regulations, how often is an Indian Air Force officer eligible for all‑India Leave Travel Concession (LTC)?",
+        "answer": "An officer is eligible for free conveyance once in a year in the second year of his service for the first time, and thereafter once a year and every alternate year to any place in India (all‑India LTC)."
+      },
+      {
+        "question": "How many cases were identified where IAF officers availed LTC while visiting a foreign country between 2010 and 2015?",
+        "answer": "49 cases were identified."
+      }
+    ]
+  },
+  {
+    "page": 56,
+    "questions": [
+      {
+        "question": "How many LTC cases involving foreign destinations were identified for the period 2010‑2015, and what was the total amount paid?",
+        "answer": "A review found 99 cases involving payment of ₹ 82.58 lakh for LTC claims to foreign destinations during 2010‑15."
+      },
+      {
+        "question": "Which Air Force Order forms the basis of the travel regulations cited in the audit, and what is its date?",
+        "answer": "The audit references Air Force Order (AFO) 318 dated 29 May 1976."
+      }
+    ]
+  },
+  {
+    "page": 57,
+    "questions": [
+      {
+        "question": "What amount was paid for LTC claims that were considered irregular and in violation of government policy?",
+        "answer": "`82.58 lakh` was paid for LTC claims that were irregular and violated the government policy."
+      },
+      {
+        "question": "Why is a journey from HQ to a foreign destination without touching any place in India disqualified for Leave Travel Concession (LTC)?",
+        "answer": "Because the LTC facility is applicable only for travelling within the territory of India, so a journey that does not touch any place in India is inherently disqualified for LTC."
+      }
+    ]
+  },
+  {
+    "page": 58,
+    "questions": []
+  },
+  {
+    "page": 59,
+    "questions": []
+  },
+  {
+    "page": 60,
+    "questions": [
+      {
+        "question": "What is the total amount of recoveries and savings reported in Annexure‑I?",
+        "answer": "`21.57 crore"
+      },
+      {
+        "question": "What is the total avoidable expenditure due to extra cost of aero‑engine overhauls as shown in Annexure‑II?",
+        "answer": "`3.86 crore"
+      }
+    ]
+  },
+  {
+    "page": 61,
+    "questions": [
+      {
+        "question": "What was the recorded delay (in months) for the first overhaul of aircraft K‑2662?",
+        "answer": "The first overhaul of aircraft K‑2662 was delayed by 9 months."
+      },
+      {
+        "question": "According to the table, what is the grand total of delay months recorded for the second overhauls of all listed aircraft?",
+        "answer": "The grand total of delay months for the second overhauls is 302 months."
+      }
+    ]
+  },
+  {
+    "page": 62,
+    "questions": []
+  }
+]
